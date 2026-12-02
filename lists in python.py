@@ -13,7 +13,7 @@ my_list.insert(2,25)
 print("after inserting 25 at index 2:",my_list)
 
 
-#extend the list with multiple elemnts
+#extend the list with multiple elemnts             
 my_list.extend([70,80])
 print("after extending with [70,80]:",my_list)
 
