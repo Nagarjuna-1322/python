@@ -2,7 +2,7 @@
 
 #acess an elements in tuple
 
-
+   
 n=4
 
 main_tuple = (10,40)
